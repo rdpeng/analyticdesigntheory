@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+editor: source
 ---
 
 ## Preprints
@@ -8,7 +9,7 @@ Peng RD, Hicks SC. "[Modeling Analytic Iteration Using Probabilistic Outcome Set
 
 ## Papers
 
-Lucchesi LR, Peng RD. "A Tabular Presentation of Variable Development," *Journal of Data Science*.
+Lucchesi LR, Peng RD. "[A Tabular Presentation of Variable Development](https://doi.org/10.6339/26-JDS1250)," *Journal of Data Science*.
 
 Columbus A, Caffo BS, Hicks SC, Peng RD. "The End is Insight: How to Know When Data Analysis is Done," *ASA Discoveries*.
 
